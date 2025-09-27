@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laxmi Chaudhary- Frontend Developer Portfolio</title>
+
+    <!-- Added external CSS link and removed embedded styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="global.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="icon.png" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;900&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+
+    <button class="theme-toggle" id="themeToggle">
+      <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="particles" id="particles"></div>
+
+    <div class="easter-egg-overlay" id="easterEggOverlay"></div>
+    <div class="easter-egg" id="easterEgg">
+      <h3>🎉 You found the secret!</h3>
+      <p>Thanks for exploring my portfolio thoroughly!</p>
+      <button
+        onclick="closeEasterEgg()"
+        style="
+          margin-top: 1rem;
+          padding: 0.5rem 1rem;
+          background: #10b981;
+          color: white;
+          border: none;
+          border-radius: var(--radius);
+          cursor: pointer;
+        "
+      >
+        Close
+      </button>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <nav class="container">
+        <div class="logo" onclick="triggerEasterEgg()" style="cursor: pointer">
+          Laxmi Chaudhary
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1xCjLCpl24b7bFAPIrvOT87x2onIz3iLB/view?usp=drivesdk"
+              download="Laxmi_Chaudhary_Resume.pdf"
+              class="resume-link"
+            >
+              <i class="fas fa-download"></i> Resume
+            </a>
+          </li>
+        </ul>
+        <button class="mobile-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="dynamic-greeting" id="dynamicGreeting"></div>
+        <!-- Added profile photo with styling -->
+        <div class="profile-photo">
+          <img
+            src="Laxmi's Photo.jpg"
+            alt="Laxmi Chaudhary - Frontend Developer"
+          />
+        </div>
+        <h1>Frontend Developer</h1>
+        <div class="typing-text" id="typingText">
+          <span id="typed-text"></span>
+          <span class="typing-cursor">&nbsp;</span>
+        </div>
+        <a href="#contact" class="cta-button">Let's Connect</a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-card fade-in reveal-left" style="--progress: 90%">
+            <i class="fab fa-html5"></i>
+            <h3>HTML</h3>
+            <p>
+              Building structured, accessible, and reliable websites with HTML5.
+            </p>
+
+            <div class="skill-progress"></div>
+          </div>
+          <div class="skill-card fade-in reveal-right" style="--progress: 85%">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>
+              Responsive layouts, Flexbox, Grid, animations, and modern CSS best
+              practices.
+            </p>
+
+            <div class="skill-progress"></div>
+          </div>
+          <div class="skill-card fade-in reveal-left" style="--progress: 80%">
+            <i class="fab fa-js-square"></i>
+            <h3>JavaScript</h3>
+            <p>
+              ES6+ features, DOM manipulation, async programming, and modern
+              JavaScript techniques.
+            </p>
+
+            <div class="skill-progress"></div>
+          </div>
+          <div class="skill-card fade-in reveal-right" style="--progress: 75%">
+            <i class="fas fa-code"></i>
+            <h3>C Programming</h3>
+            <p>
+              Fundamental programming concepts and practical implementation in
+              C.
+            </p>
+
+            <div class="skill-progress"></div>
+          </div>
+          <div class="skill-card fade-in reveal-left" style="--progress: 70%">
+            <i class="fas fa-laptop-code"></i>
+            <h3>C++</h3>
+            <p>
+              Core programming concepts and object-oriented programming in C++.
+            </p>
+
+            <div class="skill-progress"></div>
+          </div>
+          <div class="skill-card fade-in reveal-right" style="--progress: 88%">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Frontend Development</h3>
+<p>
+  Experienced in responsive design, enhancing user experience, and modern frontend development practices, with skills in Git, GitHub, and MySQL.
+</p>
+
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+          <!-- To-do list project  -->
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div class="project-content">
+              <h3>Todo List App</h3>
+              <p>
+                A dynamic todo application with local storage, drag-and-drop
+                functionality, and filter options.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Local Storage</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Laxmichaudhary26/To-Do-List"
+                  class="project-link"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flipping Card  -->
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <i class="fas fa-image"></i>
+            </div>
+            <div class="project-content">
+              <h3>Flipping Card Project</h3>
+              <p>
+                An interactive card that flips on hover using HTML and CSS,
+                showcasing smooth animations and responsive design.
+              </p>
+
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Laxmichaudhary26/Flipping_Card">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- portfolio  -->
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <i class="fas fa-palette"></i>
+            </div>
+            <div class="project-content">
+              <h3>Portfolio Website</h3>
+              <p>
+                This responsive portfolio website built from scratch using
+                semantic HTML, modern CSS, and vanilla JavaScript.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <!-- <i class="fas fa-external-link-alt"></i> Live Demo
+                </a> -->
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">Education & Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item fade-in">
+            <div class="timeline-content">
+              <h3>Bachelor of Computer Application</h3>
+              <div class="company">Kashi Institute of Technology</div>
+              <div class="date">2022 - 2025</div>
+              <p>
+  Graduated with a BCA, focusing on web development, programming fundamentals, 
+  and database management. Maintained strong academic performance while building 
+  practical coding skills through projects and internships.
+</p>
+
+            </div>
+          </div>
+
+          <div class="timeline-item fade-in">
+            <div class="timeline-content">
+              <h3>Software Development Intern</h3>
+<div class="company">Elgoss Pvt Ltd</div>
+<div class="date">1st April 2025 - 30th June 2025</div>
+<p>
+  Learned web development and Qt C++ framework. Gained practical experience by 
+  working on projects, understanding development workflows, and collaborating 
+  with the team to build functional applications.
+</p>
+
+            </div>
+          </div>
+
+          
+
+          
+
+          <div class="timeline-item fade-in">
+            <div class="timeline-content">
+              <h3>Self-Taught Learning</h3>
+<h3>Self-Taught Learning</h3>
+<div class="company">Online Platforms</div>
+<div class="date">2022 - Present</div>
+<p>
+  Learned MS Excel, MySQL, Git & GitHub and Python with the help of online platforms, 
+  exploring more technologies and building practical skills through tutorials 
+  and projects.
+</p>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Let's Work Together</h2>
+        <div class="contact-content">
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <input type="text" placeholder="Subject" required />
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="submit-button">Send Message</button>
+          </form>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/laxmi-chaudhary-11104030a/" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Laxmichaudhary26" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="www.laxmichaudhary0803@gmail.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Laxmi Chaudhary. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
